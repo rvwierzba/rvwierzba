@@ -4,16 +4,8 @@
 
 <p align="center">
   <!-- Banner -->
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE-abbrDKx0hw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707653121418?e=1761782400&v=beta&t=1M_7DUsaFOI4jRUx6kqklS25Yp942l5aIViCc852vJE" width="100%" alt="Banner Rafael Wierzba">
+  <img src="https://github.com/rvwierzba/rvwierzba.github.io/blob/main/img/meu-banner-linkedin-comFoto.png?raw=true" width="100%" alt="Banner e foto de Rafael Wierzba">
 </p>
-
-<p align="center">
-  <!-- Foto centralizada abaixo do banner -->
-  <img src="https://www.rvwtech.com.br/img/me.png" width="150" height="150" style="border-radius: 50%; border: 3px solid white;" alt="Foto de Rafael Wierzba">
-</p>
-
-
-
 
 <div>
   <h1>Rafael Vinicius Wierzba 👋</h1>
