@@ -7,7 +7,7 @@
 </p>
 
 <div style="display: flex; align-items: center;">
-  <img src="https://media.licdn.com/dms/image/v2/D4D03AQHpGzL4qowePg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1704819294145?e=1758153600&v=beta&t=23o1cniYN_2fflBcWpuD2Y-vCoAKd7_AbH-PeiDD4Ks" width="150" height="150" alt="Foto de Rafael Wierzba" style="border-radius: 50%; margin-right: 20px;">
+  <img src="https://www.rvwtech.com.br/img/me.png" width="150" height="150" alt="Foto de Rafael Wierzba" style="border-radius: 50%; margin-right: 20px;">
   <div>
     <h1>Rafael Vinicius Wierzba 👋</h1>
     <strong>Desenvolvedor Fullstack | C# | PHP | JavaScript | React | APIs REST</strong>
