@@ -10,7 +10,7 @@
   <img src="https://www.rvwtech.com.br/img/me.png" width="150" height="150" alt="Foto de Rafael Wierzba" style="border-radius: 50%; margin-right: 20px;">
   <div>
     <h1>Rafael Vinicius Wierzba 👋</h1>
-    <strong>Desenvolvedor Fullstack | C# | PHP | JavaScript | React | APIs REST</strong>
+    <strong>Desenvolvedor Fullstack | C# | PHP | JavaScript | Bootstrap | Ajax | Vue | React | APIs REST</strong>
   </div>
 </div>
 
