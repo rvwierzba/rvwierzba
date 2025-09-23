@@ -2,14 +2,19 @@
   <a href="#-versão-em-português">🇧🇷 Versão em Português</a> • <a href="#-english-version">🇺🇸 English Version</a>
 </p>
 
-<p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE-abbrDKx0hw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707653121418?e=1761782400&v=beta&t=1M_7DUsaFOI4jRUx6kqklS25Yp942l5aIViCc852vJE" alt="Banner Rafael Wierzba"/>
-</p>
+<div style="position: relative; text-align: center;">
+  <!-- Banner -->
+  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE-abbrDKx0hw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707653121418?e=1761782400&v=beta&t=1M_7DUsaFOI4jRUx6kqklS25Yp942l5aIViCc852vJE" alt="Banner Rafael Wierzba" style="width: 100%; max-height: 300px; object-fit: cover;">
 
-<div style="display: flex; align-items: center;">
-  <img src="https://www.rvwtech.com.br/img/me.png" width="150" height="150" alt="Foto de Rafael Wierzba" style="border-radius: 50%; margin-right: 20px;">
-  <div>
-    <h1>Rafael Vinicius Wierzba 👋</h1>
+  <!-- Foto sobre o banner -->
+  <img src="https://www.rvwtech.com.br/img/me.png" alt="Foto de Rafael Wierzba"
+       style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+              width: 150px; height: 150px; border-radius: 50%; border: 4px solid white;">
+</div>
+
+
+<div>
+  <h1>Rafael Vinicius Wierzba 👋</h1>
     <strong>Desenvolvedor Fullstack | C# | PHP | JavaScript | Bootstrap | Ajax | Vue | React | APIs REST</strong>
   </div>
 </div>
