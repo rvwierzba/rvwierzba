@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE-abbrDKx0hw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707653121418?e=1758153600&v=beta&t=Xub1nvfWVpsMZ4UQGdfCF3Ylvmo-8LO5ZE5szwvLQP4" alt="Banner Rafael Wierzba"/>
+  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE-abbrDKx0hw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707653121418?e=1761782400&v=beta&t=1M_7DUsaFOI4jRUx6kqklS25Yp942l5aIViCc852vJE" alt="Banner Rafael Wierzba"/>
 </p>
 
 <div style="display: flex; align-items: center;">
