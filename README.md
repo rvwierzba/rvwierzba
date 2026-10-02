@@ -4,7 +4,7 @@
 
 <p align="center">
   <!-- Banner -->
-  <img src="https://github.com/rvwierzba/rvwierzba.github.io/blob/main/img/meu-banner-linkedin-comFoto.png?raw=true" width="100%" alt="Banner e foto de Rafael Wierzba">
+  <img src="https://media.licdn.com/dms/image/v2/D4D16AQE3ZnP7u4iOGA/profile-displaybackgroundimage-shrink_350_1400/B4DZ8yjmEbHQAU-/0/1783259620035?e=1792627200&v=beta&t=puvbUFxBtmrBuw8QUgvxCMRV-aAcvb4hgq0Z90wiHfc" width="100%" alt="Banner de Rafael Wierzba">
 </p>
 
 <div>
